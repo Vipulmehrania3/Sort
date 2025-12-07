@@ -1,0 +1,5 @@
+{
+  "name": "NEET AI Notes Sorter",
+  "description": "An intelligent study companion that automatically categorizes your study materials into Physics, Chemistry, Botany, and Zoology chapters using Gemini AI.",
+  "requestFramePermissions": []
+}
